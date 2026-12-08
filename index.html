@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Data Preprocessing — Data Mining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-inner">
+            <div class="brand-title">
+                <div class="brand-mark" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3L2 8l10 5 10-5-10-5z"/>
+                        <path d="M2 13l10 5 10-5"/>
+                        <path d="M2 18l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1>Dynamic Data Preprocessing</h1>
+                    <p>Pembersihan, integrasi, transformasi, dan reduksi data CSV untuk Data Mining</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <div class="select-wrap">
+                    <select id="preset-selector" class="form-select preset-select" aria-label="Pilih Dataset Preset" onchange="handlePresetChange(this.value)">
+                        <option value="sales">Dataset 1: Transaksi Penjualan</option>
+                        <option value="coffee">Dataset 2: Kualitas Kopi</option>
+                        <option value="health">Dataset 3: Kesehatan Pasien</option>
+                        <option value="academic">Dataset 4: Akademik Mahasiswa</option>
+                    </select>
+                </div>
+
+                <div class="action-buttons">
+                    <label class="btn btn-primary" tabindex="0">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                        <span>Unggah CSV</span>
+                        <input type="file" accept=".csv,.txt" class="sr-only" onchange="handleFileUpload(event)">
+                    </label>
+                    <button type="button" class="btn btn-outline" onclick="handleDownloadExcel()" title="Unduh format Microsoft Excel (.xls)">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="8" y1="13" x2="16" y2="13"/>
+                            <line x1="8" y1="17" x2="16" y2="17"/>
+                        </svg>
+                        <span>Excel (.xls)</span>
+                    </button>
+                    <button type="button" class="btn btn-success" onclick="handleDownloadClean()" title="Unduh CSV Bersih siap Excel">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        <span>CSV Bersih</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <details class="rules-disclosure">
+            <summary class="rules-summary">
+                <div class="rules-summary-left">
+                    <span class="summary-dot" aria-hidden="true"></span>
+                    <span>Alur 5 Tahap Sistem: <strong>Skema Dinamis</strong> &rarr; <strong>Cleaning</strong> &rarr; <strong>Integrasi</strong> &rarr; <strong>Transformasi</strong> &rarr; <strong>Reduksi &amp; Ekspor</strong></span>
+                </div>
+                <span class="rules-toggle-label">
+                    <span>Detail alur</span>
+                    <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </span>
+            </summary>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <span class="rule-step-tag">01</span>
+                    <h4>Deteksi Skema Dinamis</h4>
+                    <p>Membaca atribut otomatis, merapikan nama kolom tanpa garis bawah, serta memisahkan tipe numerik dan kategorikal.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-step-tag">02</span>
+                    <h4>Pembersihan Duplikat &amp; NaN</h4>
+                    <p>Menghapus duplikat seluruh kolom atau berdasarkan Primary Key, serta menangani nilai kosong otomatis maupun manual.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-step-tag">03</span>
+                    <h4>Integrasi Teks &amp; Satuan</h4>
+                    <p>Menyeragamkan penulisan huruf pada kolom teks serta menyetarakan perbedaan skala satuan pada kolom numerik.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-step-tag">04</span>
+                    <h4>Transformasi Skala 1–4</h4>
+                    <p>Membagi nilai numerik ke dalam 4 kelas interval proporsional (1–4) serta normalisasi Min-Max pada rentang 0.0–1.0.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-step-tag">05</span>
+                    <h4>Reduksi &amp; Ekspor Excel</h4>
+                    <p>Memilih atribut relevan dan mengekspor hasil akhir dengan kolom yang langsung terpisah rapi di Microsoft Excel.</p>
+                </div>
+            </div>
+        </details>
+
+        <section class="kpi-grid" id="kpi-container" aria-label="Ringkasan Metrik Dataset"></section>
+
+        <section class="pipeline-shell" aria-label="Navigasi Tahap Preprocessing">
+            <div class="pipeline-bar">
+                <div class="pipeline-bar-info">
+                    <span class="pipeline-title">Tahapan Preprocessing</span>
+                    <span class="pipeline-subtitle" id="active-source-badge"></span>
+                </div>
+                <button type="button" id="btn-stage-all" class="btn btn-ghost btn-sm" data-stage="0" onclick="setStage(0)">
+                    Tampilkan Semua Tahap
+                </button>
+            </div>
+
+            <nav class="pipeline-nav" aria-label="Pilih Tahap">
+                <button type="button" class="step-tab" data-stage="1" onclick="setStage(1)">
+                    <span class="step-num">01</span>
+                    <span class="step-text">
+                        <span class="step-label">Inspeksi</span>
+                        <span class="step-name">Deteksi Skema</span>
+                    </span>
+                </button>
+                <button type="button" class="step-tab" data-stage="2" onclick="setStage(2)">
+                    <span class="step-num">02</span>
+                    <span class="step-text">
+                        <span class="step-label">Tahap 1</span>
+                        <span class="step-name">Data Cleaning</span>
+                    </span>
+                </button>
+                <button type="button" class="step-tab" data-stage="3" onclick="setStage(3)">
+                    <span class="step-num">03</span>
+                    <span class="step-text">
+                        <span class="step-label">Tahap 2</span>
+                        <span class="step-name">Data Integration</span>
+                    </span>
+                </button>
+                <button type="button" class="step-tab" data-stage="4" onclick="setStage(4)">
+                    <span class="step-num">04</span>
+                    <span class="step-text">
+                        <span class="step-label">Tahap 3</span>
+                        <span class="step-name">Transformation</span>
+                    </span>
+                </button>
+                <button type="button" class="step-tab" data-stage="5" onclick="setStage(5)">
+                    <span class="step-num">05</span>
+                    <span class="step-text">
+                        <span class="step-label">Tahap 4</span>
+                        <span class="step-name">Data Reduction</span>
+                    </span>
+                </button>
+                <button type="button" class="step-tab" data-stage="6" onclick="setStage(6)">
+                    <span class="step-num">06</span>
+                    <span class="step-text">
+                        <span class="step-label">Validasi</span>
+                        <span class="step-name">Ekspor Bersih</span>
+                    </span>
+                </button>
+            </nav>
+        </section>
+
+        <div id="stages-container"></div>
+
+    </main>
+
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <script src="assets/js/dataset_embedded.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,561 @@
+﻿ID Transaksi;Tanggal Transaksi;Nama Kasir;Lot Number;Usia Pembeli;Kategori Produk;Metode Pembayaran;Status Member;Jumlah Barang;Satuan Harga;Harga Satuan;Pendapatan Juta;Skor Loyalitas;Catatan Internal
+TRX-10001;2026-07-13;Maya K.;;43;FASHION;E-WALLET;platinum;5;IDR;1200000;;44.6;Promo akhir pekan
+TRX-10002;2026-06-20;Dewi L.;;57;ELEKTRONIK;E-WALLET;REGULER;3;IDR;370000;8.4;62.4;Transaksi normal
+TRX-10003;2026-02-24;Andi P.;;39;ELEKTRONIK;TUNAI;GOLD;6;JUTA IDR;1.175;21.7;44.3;Pembelian grosir
+TRX-10004;2026-09-15;Siti A.;;22;kebutuhan rumah;e-wallet;Gold;10;RIBU IDR;485;30.4;;Transaksi normal
+TRX-10005;2026-02-01;Andi P.;;60;ELEKTRONIK;E-Wallet;Platinum;3;USD;200.63;8.2;85.8;Transaksi normal
+TRX-10006;2026-10-16;Maya K.;;34;kebutuhan rumah;TRANSFER;Gold;3;IDR;2080000;;99.5;-
+TRX-10007;2026-05-16;Siti A.;;33;KESEHATAN;kredit;reguler;5;IDR;3720000;6.7;34.3;Pembelian grosir
+TRX-10008;2026-07-07;Andi P.;;34;Elektronik;e-wallet;platinum;4;JUTA IDR;3.59;14.4;89.1;Pelanggan lama
+TRX-10009;2026-01-21;Dewi L.;;28;kebutuhan rumah;Transfer;Reguler;1;RIBU IDR;3205;23.6;;Pelanggan lama
+TRX-10010;2026-01-07;Maya K.;;26;Elektronik; transfer ;SILVER;4;IDR;2010000;15.1;51.9;Pelanggan lama
+TRX-10011;2026-09-10;Andi P.;;46;Elektronik;TRANSFER;SILVER;4;JUTA IDR;3.045;;75.6;Promo akhir pekan
+TRX-10012;2026-02-09;Budi S.;;41;fashion;;platinum;9;IDR;2035000;7.4;62.1;-
+TRX-10013;2026-09-13;Budi S.;;28;fashion; transfer ;Platinum;5;IDR;3885000;27.5;24.3;Transaksi normal
+TRX-10014;2026-02-15;Rudi H.;;56;kebutuhan rumah;KREDIT;platinum;6;IDR;1645000;16;;Pelanggan lama
+TRX-10015;2026-10-18;Siti A.;;35;ELEKTRONIK;tunai;gold;8;RIBU IDR;4310;28.5;76.6;Transaksi normal
+TRX-10016;2026-03-04;Budi S.;;45;Kebutuhan Rumah;e-Wallet;PLATINUM;2;RIBU IDR;3035;;57.5;Pelanggan lama
+TRX-10017;2026-05-10;Siti A.;;31;KEBUTUHAN RUMAH; transfer ;gold;5;JUTA IDR;0.69;3.1;95.5;Transaksi normal
+TRX-10018;2026-09-13;Dewi L.;;21;fashion;  tunai ;Gold;6;IDR;515000;31.1;72.9;Pembelian grosir
+TRX-10019;2026-06-23;Dewi L.;;23;ELEKTRONIK;TUNAI ;Gold;7;JUTA IDR;2.57;31.4;;Pelanggan lama
+TRX-10020;2026-03-24;Dewi L.;;62;FASHION; transfer ;platinum;10;IDR;3115000;19.5;45;Pelanggan lama
+TRX-10021;2026-08-16;Rudi H.;;63;Kesehatan;e-Wallet;SILVER;7;RIBU IDR;3040;;90.2;Promo akhir pekan
+TRX-10022;2026-09-12;Andi P.;;47;kesehatan;E-Wallet;reguler;3;RIBU IDR;4335;17.1;70.5;Pembelian grosir
+TRX-10023;2026-08-21;Siti A.;;44;Fashion;tunai;Silver;9;RIBU IDR;3070;15.2;69.3;Pembelian grosir
+TRX-10024;2026-06-02;Siti A.;;36;KESEHATAN;KREDIT;Gold;1;IDR;240000;10.8;;-
+TRX-10025;2026-07-26;Maya K.;;47;Elektronik;Transfer;SILVER;3;RIBU IDR;3270;18.1;67.4;Transaksi normal
+TRX-10026;2026-08-20;Maya K.;;20;fashion;  tunai ;Reguler;10;RIBU IDR;2660;;71.9;Transaksi normal
+TRX-10027;2026-08-23;Andi P.;;42;elektronik;tunai;PLATINUM;5;RIBU IDR;3930;26;96.1;Promo akhir pekan
+TRX-10028;2026-02-16;Rudi H.;;30;elektronik;e-wallet;gold;6;USD;62.5;29.8;79.6;Transaksi normal
+TRX-10029;2026-10-17;Siti A.;;51;KESEHATAN;TUNAI ;platinum;5;USD;56.25;21.7;;-
+TRX-10030;2026-01-04;Maya K.;;42;kebutuhan rumah;Transfer;Gold;2;RIBU IDR;4410;27.1;36.4;Diskon voucher
+TRX-10031;2026-08-13;Andi P.;;20;kesehatan;TRANSFER;Silver;3;IDR;2315000;;25.2;-
+TRX-10032;2026-08-19;Rudi H.;;44;Fashion; transfer ;Silver;5;IDR;2640000;3.4;20.3;Pembelian grosir
+TRX-10033;2026-02-11;Rudi H.;;47;kesehatan;Transfer;REGULER;6;RIBU IDR;2280;15.8;80.3;Transaksi normal
+TRX-10034;2026-08-17;Maya K.;;19;kesehatan;TUNAI;GOLD;5;USD;193.75;19.1;;Diskon voucher
+TRX-10035;2026-10-28;Maya K.;;56;elektronik;tunai;Platinum;1;IDR;2260000;28.4;82.1;Promo akhir pekan
+TRX-10036;2026-09-13;Maya K.;;26;fashion;E-Wallet;REGULER;2;RIBU IDR;1150;;70.8;-
+TRX-10037;2026-05-23;Rudi H.;;59;FASHION;E-WALLET;platinum;5;USD;110.94;27.5;45.2;Pelanggan lama
+TRX-10038;2026-06-28;Siti A.;;48;KESEHATAN;transfer;gold;9;JUTA IDR;1.825;20.1;98.1;Promo akhir pekan
+TRX-10039;2026-07-20;Dewi L.;;60;KESEHATAN;TUNAI;REGULER;1;JUTA IDR;4.105;3;;Transaksi normal
+TRX-10040;2026-08-18;Budi S.;;34;Elektronik;E-Wallet;gold;1;IDR;2855000;20.1;66.4;Pelanggan lama
+TRX-10041;2026-06-12;Dewi L.;;51;Kebutuhan Rumah;TUNAI ;Platinum;10;RIBU IDR;1995;;73.3;-
+TRX-10042;2026-09-20;Andi P.;;61;Elektronik;Tunai;SILVER;10;JUTA IDR;2.325;31.4;72.1;Diskon voucher
+TRX-10043;2026-10-08;Maya K.;;33;KEBUTUHAN RUMAH;transfer;Reguler;3;RIBU IDR;4255;21.2;60.8;Pelanggan lama
+TRX-10044;2026-05-05;Dewi L.;;43;kesehatan;E-WALLET;platinum;5;USD;179.69;16.2;;Diskon voucher
+TRX-10045;2026-05-05;Budi S.;;34;ELEKTRONIK;Tunai;gold;3;IDR;285000;16.3;30.9;Pembelian grosir
+TRX-10046;2026-03-08;Dewi L.;;47;Fashion;KREDIT;reguler;2;IDR;1620000;;96.2;Pelanggan lama
+TRX-10047;2026-02-19;Dewi L.;;37;fashion;Tunai;platinum;6;IDR;865000;4;27.6;Diskon voucher
+TRX-10048;2026-06-17;Maya K.;;43;kesehatan;;reguler;3;IDR;4150000;14.2;62.9;Pelanggan lama
+TRX-10049;2026-04-11;Andi P.;;59;Elektronik;E-WALLET;Silver;6;RIBU IDR;3310;19.6;;Promo akhir pekan
+TRX-10050;2026-05-02;Budi S.;;34;KESEHATAN; transfer ;Silver;4;RIBU IDR;4490;24.1;47.9;Pembelian grosir
+TRX-10051;2026-03-17;Siti A.;;36;elektronik;Kredit;REGULER;8;USD;164.38;;90.1;Promo akhir pekan
+TRX-10052;2026-09-07;Maya K.;;19;fashion;TUNAI;silver;5;IDR;1860000;3.4;81.3;Promo akhir pekan
+TRX-10053;2026-02-06;Rudi H.;;58;kesehatan;  tunai ;Gold;6;JUTA IDR;3.72;9.1;87.3;-
+TRX-10054;2026-10-07;Budi S.;;49;kebutuhan rumah;tunai;gold;7;IDR;3595000;3.4;;Diskon voucher
+TRX-10055;2026-04-03;Siti A.;;44;Elektronik;TUNAI;PLATINUM;1;IDR;4175000;12.8;96;Pembelian grosir
+TRX-10056;2026-02-11;Siti A.;;44;kebutuhan rumah;e-wallet;gold;1;USD;249.06;;53.4;Pembelian grosir
+TRX-10057;2026-03-12;Budi S.;;29;kebutuhan rumah;E-WALLET;GOLD;5;RIBU IDR;1885;13.2;77.9;Transaksi normal
+TRX-10058;2026-07-19;Dewi L.;;41;KESEHATAN;Tunai;Silver;7;IDR;1860000;8.6;93.8;Pelanggan lama
+TRX-10059;2026-10-26;Budi S.;;31;Fashion;e-Wallet;silver;8;JUTA IDR;1.665;30.8;;Pembelian grosir
+TRX-10060;2026-05-09;Siti A.;;28;ELEKTRONIK;E-Wallet;reguler;3;JUTA IDR;0.265;26.2;78.7;Diskon voucher
+TRX-10061;2026-05-10;Dewi L.;;54;kesehatan;E-Wallet;gold;5;IDR;1715000;;43.9;Pelanggan lama
+TRX-10062;2026-05-09;Rudi H.;;48;KESEHATAN; transfer ;Platinum;9;USD;255.63;20.3;51.1;-
+TRX-10063;2026-03-02;Dewi L.;;52;Elektronik;  tunai ;Reguler;4;IDR;4365000;17;88.7;Pembelian grosir
+TRX-10064;2026-03-24;Andi P.;;52;KESEHATAN;kredit;Silver;3;RIBU IDR;2810;21.4;;Pembelian grosir
+TRX-10065;2026-07-18;Dewi L.;;63;KESEHATAN;tunai;platinum;8;JUTA IDR;3.775;10;87.1;Pelanggan lama
+TRX-10066;2026-06-25;Andi P.;;21;FASHION;Kredit;Platinum;6;JUTA IDR;2.44;;90.2;Promo akhir pekan
+TRX-10067;2026-03-28;Dewi L.;;28;Elektronik;kredit;Platinum;7;JUTA IDR;1.8;24.9;66.2;Pelanggan lama
+TRX-10068;2026-06-10;Andi P.;;49;Elektronik;e-wallet;PLATINUM;7;JUTA IDR;0.7;12.6;89.9;Transaksi normal
+TRX-10069;2026-06-22;Siti A.;;22;KESEHATAN;Transfer;Reguler;7;IDR;2565000;18.3;;Promo akhir pekan
+TRX-10070;2026-01-24;Rudi H.;;31;Elektronik;e-Wallet;Silver;2;IDR;1355000;21.1;78.7;-
+TRX-10071;2026-05-25;Maya K.;;35;Elektronik;TUNAI;GOLD;7;IDR;1320000;;77.8;-
+TRX-10072;2026-03-23;Budi S.;;48;Kesehatan;e-Wallet;Gold;9;IDR;4475000;26.3;68.1;-
+TRX-10073;2026-04-16;Budi S.;;53;Elektronik;e-wallet;Reguler;8;JUTA IDR;1.41;3.6;35.2;-
+TRX-10074;2026-10-10;Siti A.;;29;FASHION;Tunai;GOLD;9;IDR;3190000;26.3;;Pembelian grosir
+TRX-10075;2026-03-08;Andi P.;;26;KEBUTUHAN RUMAH;KREDIT;silver;10;JUTA IDR;4.27;23.8;35.9;Diskon voucher
+TRX-10076;2026-09-12;Rudi H.;;47;fashion;Tunai;gold;9;JUTA IDR;0.98;;35.5;Promo akhir pekan
+TRX-10077;2026-10-26;Andi P.;;42;Elektronik;TUNAI ;Gold;5;USD;138.44;31.3;25;-
+TRX-10078;2026-06-19;Budi S.;;;FASHION;  tunai ;Reguler;5;USD;117.19;12.8;55.8;Transaksi normal
+TRX-10079;2026-05-21;Budi S.;;29;Fashion;kredit;platinum;7;JUTA IDR;1.93;21.4;;Promo akhir pekan
+TRX-10080;2026-07-24;Dewi L.;;49;KEBUTUHAN RUMAH;TUNAI ;Silver;3;JUTA IDR;1.735;16.4;59.7;Pelanggan lama
+TRX-10081;2026-03-11;Siti A.;;20;Fashion;KREDIT;gold;5;JUTA IDR;0.485;;34.9;Pembelian grosir
+TRX-10082;2026-03-16;Andi P.;;41;KESEHATAN;E-WALLET;silver;3;IDR;3125000;30;81.5;Pembelian grosir
+TRX-10083;2026-07-06;Siti A.;;51;Fashion; transfer ;SILVER;7;RIBU IDR;3945;12.1;99.6;-
+TRX-10084;2026-08-01;Dewi L.;;23;ELEKTRONIK;transfer;SILVER;9;JUTA IDR;3.87;20.5;;Pelanggan lama
+TRX-10085;2026-07-10;Andi P.;;58;FASHION;Tunai;reguler;5;USD;65.31;25.5;68.2;-
+TRX-10086;2026-07-21;Siti A.;;19;KESEHATAN;tunai;REGULER;1;RIBU IDR;1365;;27.8;Pembelian grosir
+TRX-10087;2026-10-14;Andi P.;;64;KEBUTUHAN RUMAH;tunai;reguler;1;IDR;250000;8.5;77.3;Pelanggan lama
+TRX-10088;2026-03-12;Rudi H.;;39;Kesehatan;transfer;REGULER;2;IDR;4355000;19.9;57;Pelanggan lama
+TRX-10089;2026-05-03;Rudi H.;;61;Kesehatan;E-WALLET;Silver;3;JUTA IDR;3.175;9.1;;-
+TRX-10090;2026-04-27;Siti A.;;37;fashion;TRANSFER;GOLD;10;JUTA IDR;3.465;16.1;32.1;Transaksi normal
+TRX-10091;2026-09-15;Budi S.;;52;Fashion;e-wallet;Gold;9;RIBU IDR;860;;60.9;-
+TRX-10092;2026-08-16;Siti A.;;59;Kesehatan;E-WALLET;Platinum;3;USD;54.06;24;27.9;Transaksi normal
+TRX-10093;2026-06-05;Maya K.;;32;Fashion;Transfer;SILVER;3;IDR;1400000;6.1;30.8;Pelanggan lama
+TRX-10094;2026-01-05;Maya K.;;49;Kesehatan;transfer;Gold;6;RIBU IDR;2050;4.4;;-
+TRX-10095;2026-08-22;Dewi L.;;45;Kebutuhan Rumah;Tunai;Platinum;10;IDR;300000;13;63.2;Promo akhir pekan
+TRX-10096;2026-01-23;Maya K.;;32;FASHION;  tunai ;SILVER;10;JUTA IDR;0.52;;35;Promo akhir pekan
+TRX-10097;2026-03-28;Siti A.;;28;kesehatan; transfer ;Gold;2;JUTA IDR;4.025;17.7;83.4;Diskon voucher
+TRX-10098;2026-01-03;Budi S.;;36;Kebutuhan Rumah;Tunai;SILVER;2;RIBU IDR;3770;12.3;75.7;Pelanggan lama
+TRX-10099;2026-04-04;Dewi L.;;51;ELEKTRONIK;TRANSFER;Silver;7;USD;31.56;28.4;;Diskon voucher
+TRX-10100;2026-06-27;Siti A.;;24;Kesehatan;KREDIT;GOLD;1;JUTA IDR;4.045;27.9;25.9;-
+TRX-10101;2026-05-05;Dewi L.;;27;Kesehatan;kredit;REGULER;9;IDR;1640000;;94.8;Diskon voucher
+TRX-10102;2026-10-05;Maya K.;;29;KESEHATAN;kredit;GOLD;6;IDR;1385000;5.7;97.1;Transaksi normal
+TRX-10103;2026-08-18;Dewi L.;;49;fashion;e-wallet;Reguler;2;JUTA IDR;0.47;16.2;48;Pembelian grosir
+TRX-10104;2026-02-18;Budi S.;;21;KESEHATAN;  tunai ;SILVER;3;IDR;2535000;18.9;;Pembelian grosir
+TRX-10105;2026-04-18;Andi P.;;62;Elektronik;TUNAI;Platinum;9;USD;70.31;4.6;73.5;Pelanggan lama
+TRX-10106;2026-08-02;Rudi H.;;62;Kesehatan;e-wallet;Gold;7;RIBU IDR;1945;;84.9;Promo akhir pekan
+TRX-10107;2026-07-21;Dewi L.;;42;KESEHATAN;e-Wallet;Reguler;9;JUTA IDR;2.65;3.9;71;-
+TRX-10108;2026-03-16;Siti A.;;31;KEBUTUHAN RUMAH;tunai;reguler;2;JUTA IDR;3.76;7.6;79.8;Pelanggan lama
+TRX-10109;2026-04-02;Dewi L.;;25;kebutuhan rumah;e-Wallet;reguler;8;RIBU IDR;305;15.1;;Promo akhir pekan
+TRX-10110;2026-01-14;Andi P.;;64;kebutuhan rumah;e-Wallet;GOLD;10;IDR;2860000;7.3;92.3;Transaksi normal
+TRX-10111;2026-04-27;Andi P.;;31;KEBUTUHAN RUMAH;TRANSFER;platinum;3;USD;78.75;;35;Pembelian grosir
+TRX-10112;2026-04-19;Dewi L.;;28;fashion;TRANSFER;Gold;8;RIBU IDR;2265;28.5;23.5;Diskon voucher
+TRX-10113;2026-10-15;Dewi L.;;50;Fashion;transfer;SILVER;9;IDR;605000;14.4;24;Pembelian grosir
+TRX-10114;2026-07-12;Andi P.;;33;Kesehatan;Kredit;SILVER;9;IDR;280000;28.9;;Transaksi normal
+TRX-10115;2026-10-05;Budi S.;;63;kesehatan;TUNAI ;REGULER;1;IDR;4465000;24.5;95.4;Pelanggan lama
+TRX-10116;2026-09-27;Rudi H.;;22;KEBUTUHAN RUMAH; transfer ;SILVER;6;JUTA IDR;1.255;;79.2;Pembelian grosir
+TRX-10117;2026-07-20;Dewi L.;;44;elektronik;  tunai ;reguler;4;JUTA IDR;0.87;9.8;92;Pelanggan lama
+TRX-10118;2026-07-20;Andi P.;;24;Kesehatan;Kredit;platinum;2;RIBU IDR;2250;12.6;73.3;Diskon voucher
+TRX-10119;2026-03-19;Andi P.;;21;Elektronik;Transfer;reguler;10;USD;96.25;10;;Pembelian grosir
+TRX-10120;2026-02-04;Siti A.;;63;fashion;TRANSFER;Silver;2;JUTA IDR;3.72;9.6;30.2;Promo akhir pekan
+TRX-10121;2026-03-16;Rudi H.;;34;FASHION;kredit;silver;2;IDR;895000;;44.1;-
+TRX-10122;2026-02-13;Maya K.;;38;kesehatan;TUNAI;gold;7;IDR;3140000;31.7;92.3;Promo akhir pekan
+TRX-10123;2026-10-10;Siti A.;;64;Fashion;Tunai;Gold;5;USD;62.19;27.3;34.7;Pembelian grosir
+TRX-10124;2026-09-14;Dewi L.;;26;Fashion;;gold;6;RIBU IDR;195;22.8;30;-
+TRX-10125;2026-02-07;Budi S.;;20;kebutuhan rumah;kredit;Platinum;6;JUTA IDR;1.045;21;64.1;Transaksi normal
+TRX-10126;2026-03-12;Rudi H.;;47;elektronik;tunai;gold;2;IDR;2535000;;56.9;Pelanggan lama
+TRX-10127;2026-10-28;Rudi H.;;59;KESEHATAN;transfer;Gold;6;RIBU IDR;1500;10.7;99.2;-
+TRX-10128;2026-05-16;Rudi H.;;20;elektronik;kredit;GOLD;9;IDR;1795000;9.6;21.1;Pelanggan lama
+TRX-10129;2026-03-23;Andi P.;;40;FASHION;Tunai;PLATINUM;6;RIBU IDR;3150;31.8;;Transaksi normal
+TRX-10130;2026-08-02;Maya K.;;54;KEBUTUHAN RUMAH;TRANSFER;platinum;10;USD;170;25.6;70.6;Diskon voucher
+TRX-10131;2026-02-14;Siti A.;;63;ELEKTRONIK;  tunai ;PLATINUM;2;RIBU IDR;4195;;39.9;-
+TRX-10132;2026-04-28;Budi S.;;47;ELEKTRONIK;kredit;GOLD;6;USD;99.06;21.7;90;Pembelian grosir
+TRX-10133;2026-07-14;Andi P.;;51;KEBUTUHAN RUMAH;Kredit;platinum;6;IDR;4090000;24.1;25.3;Promo akhir pekan
+TRX-10134;2026-07-16;Rudi H.;;39;Elektronik;transfer;Reguler;10;IDR;290000;21.4;;-
+TRX-10135;2026-05-09;Siti A.;;29;ELEKTRONIK;KREDIT;gold;4;JUTA IDR;2.19;7.3;70.6;Transaksi normal
+TRX-10136;2026-02-01;Budi S.;;52;ELEKTRONIK;KREDIT;silver;9;USD;30.94;;53.7;-
+TRX-10137;2026-03-25;Maya K.;;41;elektronik;Kredit;REGULER;3;IDR;2730000;18.5;98.7;Promo akhir pekan
+TRX-10138;2026-06-02;Maya K.;;55;kebutuhan rumah;Kredit;GOLD;2;JUTA IDR;3.695;19.7;32.1;Pelanggan lama
+TRX-10139;2026-02-11;Andi P.;;33;elektronik;TUNAI ;platinum;5;IDR;3395000;25.6;;Diskon voucher
+TRX-10140;2026-02-17;Siti A.;;35;kebutuhan rumah;E-WALLET;Platinum;7;IDR;130000;30.1;65.3;Pembelian grosir
+TRX-10141;2026-05-16;Dewi L.;;37;Kesehatan;kredit;PLATINUM;10;JUTA IDR;0.41;;84.2;Pembelian grosir
+TRX-10142;2026-03-24;Siti A.;;51;Kesehatan;KREDIT;gold;7;USD;189.38;8.9;74.9;-
+TRX-10143;2026-01-09;Rudi H.;;51;KESEHATAN;tunai;silver;10;JUTA IDR;1.475;6.2;75.8;-
+TRX-10144;2026-06-10;Dewi L.;;51;kesehatan;Kredit;platinum;7;IDR;660000;19.2;;Transaksi normal
+TRX-10145;2026-09-11;Andi P.;;22;ELEKTRONIK;E-Wallet;gold;4;IDR;165000;26.3;72.3;Pembelian grosir
+TRX-10146;2026-04-08;Siti A.;;42;elektronik;Kredit;Silver;1;RIBU IDR;1630;;32.2;Transaksi normal
+TRX-10147;2026-05-23;Budi S.;;45;elektronik;TUNAI;SILVER;9;RIBU IDR;3385;20.3;67.7;Pembelian grosir
+TRX-10148;2026-06-24;Andi P.;;64;Kebutuhan Rumah;kredit;gold;10;USD;31.56;3.8;97.1;Transaksi normal
+TRX-10149;2026-07-05;Maya K.;;32;Kebutuhan Rumah;KREDIT;Silver;10;RIBU IDR;635;14.6;;Diskon voucher
+TRX-10150;2026-08-19;Budi S.;;48;kesehatan;tunai;reguler;4;RIBU IDR;2945;8;26.2;-
+TRX-10151;2026-06-21;Siti A.;;43;Elektronik;TUNAI;REGULER;9;RIBU IDR;3020;;44.2;Pelanggan lama
+TRX-10152;2026-06-06;Dewi L.;;29;FASHION;Tunai;silver;8;RIBU IDR;865;14;44.5;-
+TRX-10153;2026-01-23;Siti A.;;31;kebutuhan rumah;transfer;PLATINUM;6;JUTA IDR;3.99;4.7;84.9;Pembelian grosir
+TRX-10154;2026-08-06;Rudi H.;;58;FASHION;Tunai;Gold;6;IDR;375000;12;;Promo akhir pekan
+TRX-10155;2026-06-27;Andi P.;;44;kesehatan;e-Wallet;PLATINUM;1;IDR;310000;24.4;98.7;Diskon voucher
+TRX-10156;2026-02-07;Rudi H.;;24;fashion;Transfer;REGULER;1;IDR;3260000;;24.3;Pembelian grosir
+TRX-10157;2026-04-16;Budi S.;;60;KEBUTUHAN RUMAH;tunai;Gold;4;JUTA IDR;2.015;26.7;48.7;Diskon voucher
+TRX-10158;2026-01-26;Rudi H.;;63;elektronik;  tunai ;SILVER;1;IDR;3045000;10.1;55.9;Diskon voucher
+TRX-10159;2026-02-23;Rudi H.;;59;elektronik;TUNAI ;GOLD;6;RIBU IDR;915;5.3;;Diskon voucher
+TRX-10160;2026-10-04;Maya K.;;36;FASHION;TUNAI ;GOLD;7;RIBU IDR;840;31.7;43.9;Transaksi normal
+TRX-10161;2026-07-26;Siti A.;;21;kesehatan;TUNAI ;silver;1;RIBU IDR;2525;;93.8;Promo akhir pekan
+TRX-10162;2026-06-26;Rudi H.;;45;kesehatan;kredit;PLATINUM;3;RIBU IDR;1120;28.1;49;Transaksi normal
+TRX-10163;2026-10-08;Andi P.;;32;Kebutuhan Rumah;e-wallet;SILVER;7;IDR;2795000;28.1;80;Transaksi normal
+TRX-10164;2026-09-15;Siti A.;;46;ELEKTRONIK;  tunai ;Gold;4;RIBU IDR;2645;30.5;;-
+TRX-10165;2026-05-12;Dewi L.;;22;ELEKTRONIK; transfer ;PLATINUM;3;JUTA IDR;3.095;26.3;59.1;-
+TRX-10166;2026-01-08;Siti A.;;60;kesehatan; transfer ;PLATINUM;1;JUTA IDR;0.545;;90.1;Pembelian grosir
+TRX-10167;2026-01-14;Dewi L.;;27;KESEHATAN;transfer;silver;10;IDR;270000;8.6;32.6;Pembelian grosir
+TRX-10168;2026-09-23;Budi S.;;57;Kesehatan;tunai;SILVER;8;JUTA IDR;0.845;15.2;58.7;Promo akhir pekan
+TRX-10169;2026-07-06;Maya K.;;63;KEBUTUHAN RUMAH; transfer ;reguler;7;JUTA IDR;3.65;7;;Promo akhir pekan
+TRX-10170;2026-08-23;Siti A.;;28;Kesehatan;kredit;Reguler;10;RIBU IDR;3475;9.7;35.7;Transaksi normal
+TRX-10171;2026-01-03;Maya K.;;57;KESEHATAN;kredit;GOLD;2;IDR;2965000;;64.2;Pelanggan lama
+TRX-10172;2026-07-03;Dewi L.;;51;fashion;Tunai;platinum;3;USD;273.13;5.2;27.1;Transaksi normal
+TRX-10173;2026-01-23;Siti A.;;52;kebutuhan rumah;e-wallet;PLATINUM;2;USD;19.06;9.7;85.9;-
+TRX-10174;2026-10-10;Siti A.;;51;KEBUTUHAN RUMAH;e-Wallet;Platinum;2;IDR;775000;20.9;;Transaksi normal
+TRX-10175;2026-08-04;Budi S.;;48;Elektronik;TRANSFER;GOLD;8;RIBU IDR;2495;24.3;74;-
+TRX-10176;2026-04-22;Dewi L.;;48;elektronik;kredit;SILVER;8;USD;262.5;;82.9;-
+TRX-10177;2026-04-10;Rudi H.;;57;Kebutuhan Rumah;TUNAI ;Platinum;7;USD;210.31;20.5;20.9;Pelanggan lama
+TRX-10178;2026-03-02;Rudi H.;;39;Elektronik;e-Wallet;platinum;9;IDR;1050000;10.1;48.5;Pembelian grosir
+TRX-10179;2026-03-28;Maya K.;;58;Elektronik;Transfer;gold;9;USD;6.25;4.8;;Diskon voucher
+TRX-10180;2026-04-08;Rudi H.;;34;Fashion;KREDIT;REGULER;8;RIBU IDR;1425;10.2;67;Diskon voucher
+TRX-10181;2026-09-01;Maya K.;;31;KESEHATAN;TUNAI ;PLATINUM;3;USD;125;;92.8;Pelanggan lama
+TRX-10182;2026-05-23;Dewi L.;;25;ELEKTRONIK; transfer ;Gold;4;JUTA IDR;4.315;28.3;68.7;Transaksi normal
+TRX-10183;2026-04-11;Budi S.;;57;kebutuhan rumah;TRANSFER;silver;10;IDR;3675000;26.1;79;Pembelian grosir
+TRX-10184;2026-06-08;Rudi H.;;53;KESEHATAN;E-WALLET;PLATINUM;7;RIBU IDR;2130;14.3;;Diskon voucher
+TRX-10185;2026-07-12;Rudi H.;;36;Elektronik;transfer;Silver;2;USD;46.88;30.7;58.1;Pembelian grosir
+TRX-10186;2026-01-22;Andi P.;;62;kebutuhan rumah;KREDIT;gold;3;RIBU IDR;2690;;57.3;Pelanggan lama
+TRX-10187;2026-09-27;Budi S.;;56;KESEHATAN;TUNAI;gold;6;IDR;3105000;16.3;40.1;-
+TRX-10188;2026-02-19;Andi P.;;41;FASHION;e-Wallet;Reguler;4;JUTA IDR;3.595;3.7;70.1;Promo akhir pekan
+TRX-10189;2026-05-12;Siti A.;;52;KESEHATAN;Kredit;reguler;6;USD;256.25;30.7;;-
+TRX-10190;2026-09-14;Maya K.;;63;fashion;Kredit;Gold;1;IDR;1355000;21.1;88;Transaksi normal
+TRX-10191;2026-05-26;Budi S.;;41;ELEKTRONIK;e-Wallet;SILVER;8;RIBU IDR;4330;;51.5;Pelanggan lama
+TRX-10192;2026-02-18;Dewi L.;;29;Elektronik;e-wallet;GOLD;10;IDR;1970000;10.7;93.6;Transaksi normal
+TRX-10193;2026-03-13;Rudi H.;;33;fashion;TRANSFER;SILVER;8;IDR;4290000;6.6;59.2;Diskon voucher
+TRX-10194;2026-07-18;Budi S.;;;Kesehatan;KREDIT;Silver;5;USD;213.44;31.6;53.2;Pelanggan lama
+TRX-10195;2026-05-12;Dewi L.;;37;FASHION;e-Wallet;reguler;4;JUTA IDR;0.97;9.1;92;Promo akhir pekan
+TRX-10196;2026-10-28;Rudi H.;;33;fashion;tunai;PLATINUM;5;JUTA IDR;3.71;;58.9;Promo akhir pekan
+TRX-10197;2026-07-27;Dewi L.;;33;Kesehatan;Tunai;Silver;1;IDR;330000;29.7;55.4;-
+TRX-10198;2026-03-23;Maya K.;;64;ELEKTRONIK;e-wallet;PLATINUM;6;RIBU IDR;3880;19.6;56.5;Diskon voucher
+TRX-10199;2026-03-23;Budi S.;;36;fashion;e-Wallet;SILVER;8;RIBU IDR;1190;15.1;;Promo akhir pekan
+TRX-10200;2026-04-05;Budi S.;;23;Kebutuhan Rumah;e-Wallet;gold;5;JUTA IDR;3.78;24.8;63.2;Promo akhir pekan
+TRX-10201;2026-02-13;Dewi L.;;22;kebutuhan rumah;  tunai ;REGULER;10;IDR;3835000;;56.8;Transaksi normal
+TRX-10202;2026-09-07;Andi P.;;35;KEBUTUHAN RUMAH;e-Wallet;SILVER;3;USD;175.94;26.2;49.9;Diskon voucher
+TRX-10203;2026-07-10;Andi P.;;42;Fashion;tunai;Gold;4;IDR;210000;23.9;36.8;Transaksi normal
+TRX-10204;2026-08-02;Budi S.;;39;kesehatan;TUNAI ;REGULER;2;USD;54.38;14.3;;Pembelian grosir
+TRX-10205;2026-04-02;Maya K.;;63;FASHION;TUNAI;Gold;9;IDR;2800000;30.4;71;Diskon voucher
+TRX-10206;2026-04-01;Maya K.;;23;kebutuhan rumah;TUNAI ;reguler;6;IDR;1080000;;51;Transaksi normal
+TRX-10207;2026-10-21;Rudi H.;;23;KEBUTUHAN RUMAH;E-Wallet;platinum;1;IDR;2205000;26.9;86.9;Pembelian grosir
+TRX-10208;2026-10-22;Budi S.;;29;Kesehatan;Tunai;GOLD;10;IDR;1545000;20.1;74.9;Transaksi normal
+TRX-10209;2026-04-28;Andi P.;;38;elektronik;e-Wallet;GOLD;7;RIBU IDR;3020;10.8;;Transaksi normal
+TRX-10210;2026-07-15;Andi P.;;25;kebutuhan rumah; transfer ;GOLD;6;IDR;2545000;8;35.3;Promo akhir pekan
+TRX-10211;2026-04-27;Maya K.;;31;kebutuhan rumah;transfer;Silver;8;JUTA IDR;1.625;;68.6;Pembelian grosir
+TRX-10212;2026-05-15;Andi P.;;42;kebutuhan rumah;TUNAI;SILVER;4;RIBU IDR;2005;4.6;74.2;Diskon voucher
+TRX-10213;2026-08-03;Andi P.;;41;Kesehatan;Kredit;silver;8;JUTA IDR;3.995;21.2;95.8;Diskon voucher
+TRX-10214;2026-03-22;Andi P.;;34;Kebutuhan Rumah;TUNAI;silver;3;RIBU IDR;3780;8.3;;Pembelian grosir
+TRX-10215;2026-09-25;Siti A.;;63;kesehatan;TUNAI ;SILVER;6;IDR;1420000;3.5;46.1;Diskon voucher
+TRX-10216;2026-09-27;Siti A.;;34;kebutuhan rumah; transfer ;REGULER;7;IDR;1755000;;27.4;Diskon voucher
+TRX-10217;2026-09-12;Maya K.;;26;Kebutuhan Rumah;e-wallet;REGULER;3;RIBU IDR;1005;30;87.5;Pembelian grosir
+TRX-10218;2026-04-11;Siti A.;;32;Elektronik; transfer ;platinum;9;IDR;1190000;4.1;58.6;Diskon voucher
+TRX-10219;2026-06-19;Maya K.;;46;KEBUTUHAN RUMAH;e-Wallet;REGULER;6;RIBU IDR;3970;10;;Pembelian grosir
+TRX-10220;2026-05-05;Dewi L.;;60;kebutuhan rumah;tunai;platinum;4;USD;223.44;24.7;93;-
+TRX-10221;2026-06-05;Andi P.;;40;ELEKTRONIK;KREDIT;SILVER;1;IDR;615000;;37.1;-
+TRX-10222;2026-10-18;Rudi H.;;20;kebutuhan rumah;kredit;PLATINUM;2;JUTA IDR;3.41;29.5;44.5;Pelanggan lama
+TRX-10223;2026-06-11;Andi P.;;53;elektronik;TRANSFER;SILVER;1;JUTA IDR;0.495;19.4;36.3;Transaksi normal
+TRX-10224;2026-07-27;Maya K.;;51;FASHION;Kredit;gold;6;IDR;2235000;19.6;;-
+TRX-10225;2026-06-22;Maya K.;;59;Kebutuhan Rumah;E-WALLET;GOLD;9;USD;9.69;7.2;68.1;Pelanggan lama
+TRX-10226;2026-03-07;Andi P.;;25;KEBUTUHAN RUMAH;E-Wallet;platinum;8;JUTA IDR;1.435;;35.3;Transaksi normal
+TRX-10227;2026-03-08;Dewi L.;;50;kesehatan;e-wallet;Silver;6;RIBU IDR;4235;7.3;63.9;-
+TRX-10228;2026-08-11;Andi P.;;55;fashion;tunai;Reguler;4;RIBU IDR;4150;5.6;71.3;Pelanggan lama
+TRX-10229;2026-07-20;Andi P.;;35;kesehatan;Kredit;reguler;4;RIBU IDR;850;19.9;;Pelanggan lama
+TRX-10230;2026-03-09;Maya K.;;26;KEBUTUHAN RUMAH;e-Wallet;reguler;3;IDR;310000;6.8;36.1;Pembelian grosir
+TRX-10231;2026-01-18;Andi P.;;57;FASHION;TUNAI ;Gold;7;JUTA IDR;3.7;;42.2;Transaksi normal
+TRX-10232;2026-08-25;Rudi H.;;58;kebutuhan rumah;Kredit;Reguler;4;USD;103.44;3.7;74.9;Promo akhir pekan
+TRX-10233;2026-01-04;Rudi H.;;33;elektronik;Tunai;GOLD;4;IDR;3270000;30.5;83.3;Promo akhir pekan
+TRX-10234;2026-03-14;Budi S.;;51;fashion;;Gold;6;IDR;4090000;28.2;31.6;Pembelian grosir
+TRX-10235;2026-08-08;Budi S.;;60;Kesehatan;kredit;Platinum;3;JUTA IDR;2.805;18.6;99.6;Transaksi normal
+TRX-10236;2026-10-13;Siti A.;;27;KESEHATAN;transfer;Platinum;6;IDR;410000;;45.6;Transaksi normal
+TRX-10237;2026-02-19;Rudi H.;;49;FASHION;Kredit;platinum;3;RIBU IDR;1875;7.6;69;Pelanggan lama
+TRX-10238;2026-06-16;Andi P.;;36;KEBUTUHAN RUMAH;E-WALLET;Platinum;10;IDR;1790000;26.6;58.8;-
+TRX-10239;2026-05-17;Budi S.;;40;Kesehatan;e-Wallet;GOLD;10;JUTA IDR;3.4;9.1;;Pelanggan lama
+TRX-10240;2026-05-14;Rudi H.;;52;KESEHATAN;transfer;gold;1;JUTA IDR;3.045;28.8;78.5;-
+TRX-10241;2026-07-22;Rudi H.;;26;Kebutuhan Rumah;kredit;GOLD;5;RIBU IDR;2190;;40.9;Diskon voucher
+TRX-10242;2026-06-18;Siti A.;;35;fashion;Kredit;GOLD;2;USD;173.44;9.7;73.8;-
+TRX-10243;2026-09-25;Budi S.;;46;Fashion;  tunai ;GOLD;5;JUTA IDR;0.835;28.8;62.9;Transaksi normal
+TRX-10244;2026-09-06;Dewi L.;;29;FASHION;e-Wallet;Silver;5;RIBU IDR;605;19.8;;-
+TRX-10245;2026-10-28;Budi S.;;30;kesehatan;Transfer;SILVER;10;JUTA IDR;0.89;11.5;48.3;Diskon voucher
+TRX-10246;2026-03-28;Maya K.;;35;Fashion;  tunai ;Silver;5;USD;209.38;;98.5;-
+TRX-10247;2026-05-15;Rudi H.;;30;Kebutuhan Rumah;KREDIT;Silver;10;RIBU IDR;2470;25.9;34.5;Pembelian grosir
+TRX-10248;2026-05-02;Rudi H.;;35;Kebutuhan Rumah;E-WALLET;Silver;2;JUTA IDR;4.29;27.5;68.2;Promo akhir pekan
+TRX-10249;2026-02-05;Dewi L.;;41;KEBUTUHAN RUMAH;Transfer;gold;10;RIBU IDR;765;11.7;;Pelanggan lama
+TRX-10250;2026-05-07;Dewi L.;;55;Fashion;tunai;reguler;8;JUTA IDR;3.53;21.5;92.4;Diskon voucher
+TRX-10251;2026-09-01;Dewi L.;;33;Fashion;TUNAI;reguler;10;RIBU IDR;3805;;71;Transaksi normal
+TRX-10252;2026-05-07;Maya K.;;36;fashion;Transfer;reguler;4;USD;112.5;4.3;78.1;Diskon voucher
+TRX-10253;2026-10-14;Andi P.;;30;ELEKTRONIK;  tunai ;Platinum;3;RIBU IDR;235;5.3;41.4;-
+TRX-10254;2026-04-08;Budi S.;;55;elektronik;TUNAI ;PLATINUM;10;IDR;640000;11;;Promo akhir pekan
+TRX-10255;2026-03-05;Dewi L.;;48;Fashion;TRANSFER;platinum;4;IDR;375000;18.3;54.2;Pelanggan lama
+TRX-10256;2026-06-05;Rudi H.;;56;fashion;transfer;Silver;7;JUTA IDR;1.245;;94;Promo akhir pekan
+TRX-10257;2026-01-21;Budi S.;;29;elektronik;  tunai ;silver;8;IDR;4005000;30.9;47;Pembelian grosir
+TRX-10258;2026-04-18;Andi P.;;34;Elektronik;E-WALLET;Gold;7;JUTA IDR;3.12;14.7;26.9;Pelanggan lama
+TRX-10259;2026-03-22;Rudi H.;;43;kesehatan; transfer ;PLATINUM;3;IDR;4295000;20.7;;Diskon voucher
+TRX-10260;2026-03-07;Maya K.;;37;KEBUTUHAN RUMAH; transfer ;gold;3;JUTA IDR;0.94;10.6;28.8;Pelanggan lama
+TRX-10261;2026-03-24;Maya K.;;38;FASHION;  tunai ;silver;2;USD;268.75;;63.5;Transaksi normal
+TRX-10262;2026-03-07;Budi S.;;51;ELEKTRONIK;Tunai;Gold;2;JUTA IDR;1.935;6.2;66.6;Pembelian grosir
+TRX-10263;2026-05-13;Rudi H.;;22;Kebutuhan Rumah;e-Wallet;Gold;7;JUTA IDR;3.89;14;90.2;Diskon voucher
+TRX-10264;2026-05-19;Andi P.;;50;Kesehatan;E-WALLET;platinum;10;IDR;480000;10.7;;Diskon voucher
+TRX-10265;2026-10-20;Maya K.;;58;Fashion; transfer ;Gold;6;JUTA IDR;0.715;29.3;80.2;Promo akhir pekan
+TRX-10266;2026-02-07;Siti A.;;57;KESEHATAN;transfer;reguler;6;RIBU IDR;2960;;75.1;Pelanggan lama
+TRX-10267;2026-08-04;Siti A.;;56;KEBUTUHAN RUMAH;TUNAI ;PLATINUM;8;RIBU IDR;3385;14.1;79.4;Pembelian grosir
+TRX-10268;2026-07-10;Budi S.;;56;FASHION;TUNAI;Platinum;10;JUTA IDR;2.29;29.8;92.7;Transaksi normal
+TRX-10269;2026-01-14;Rudi H.;;48;KEBUTUHAN RUMAH;Kredit;gold;6;RIBU IDR;540;15;;Transaksi normal
+TRX-10270;2026-07-02;Maya K.;;29;KEBUTUHAN RUMAH;Transfer;REGULER;9;USD;38.44;23.4;98.4;Transaksi normal
+TRX-10271;2026-10-03;Rudi H.;;31;ELEKTRONIK;e-Wallet;PLATINUM;10;USD;144.69;;29.8;Promo akhir pekan
+TRX-10272;2026-05-02;Andi P.;;31;Kesehatan;  tunai ;REGULER;4;IDR;2720000;22.9;63.8;Transaksi normal
+TRX-10273;2026-09-25;Maya K.;;48;Kesehatan;kredit;silver;8;JUTA IDR;4.205;10.8;98.2;Diskon voucher
+TRX-10274;2026-01-23;Budi S.;;25;FASHION;e-Wallet;Reguler;9;JUTA IDR;3.26;20.5;;Pembelian grosir
+TRX-10275;2026-09-18;Siti A.;;34;Elektronik;E-Wallet;SILVER;4;IDR;4460000;19.5;83.6;Pembelian grosir
+TRX-10276;2026-01-02;Siti A.;;32;ELEKTRONIK;KREDIT;SILVER;4;RIBU IDR;2365;;67;Pembelian grosir
+TRX-10277;2026-08-15;Siti A.;;24;KESEHATAN;TRANSFER;Silver;8;USD;232.19;16.5;52;Promo akhir pekan
+TRX-10278;2026-02-28;Budi S.;;30;Elektronik;  tunai ;Gold;2;IDR;2360000;9.3;97.6;Diskon voucher
+TRX-10279;2026-09-19;Andi P.;;27;Fashion;E-Wallet;platinum;5;USD;94.69;5.9;;Pembelian grosir
+TRX-10280;2026-05-18;Andi P.;;36;kesehatan;tunai;Reguler;3;IDR;3825000;27.3;84;Pelanggan lama
+TRX-10281;2026-07-04;Andi P.;;33;KESEHATAN;TUNAI;platinum;5;IDR;2040000;;84.8;Diskon voucher
+TRX-10282;2026-04-04;Andi P.;;32;Kebutuhan Rumah;Kredit;REGULER;10;RIBU IDR;4295;9.8;58.2;Promo akhir pekan
+TRX-10283;2026-09-28;Dewi L.;;63;Fashion;Kredit;Gold;2;RIBU IDR;2990;10.4;57.3;Transaksi normal
+TRX-10284;2026-02-27;Rudi H.;;64;FASHION;e-Wallet;Gold;10;IDR;1555000;10.2;;Pelanggan lama
+TRX-10285;2026-05-04;Dewi L.;;36;Kebutuhan Rumah; transfer ;gold;4;IDR;3305000;28.5;49.1;-
+TRX-10286;2026-04-11;Andi P.;;45;elektronik;TRANSFER;silver;7;IDR;1565000;;34.3;-
+TRX-10287;2026-03-13;Rudi H.;;51;Elektronik;tunai;GOLD;4;RIBU IDR;1910;28.2;83.5;Pelanggan lama
+TRX-10288;2026-02-20;Budi S.;;29;KEBUTUHAN RUMAH;TUNAI ;silver;8;IDR;1670000;4.8;68.8;-
+TRX-10289;2026-01-01;Maya K.;;52;Kebutuhan Rumah;Transfer;PLATINUM;1;JUTA IDR;1.7;27.1;;Pelanggan lama
+TRX-10290;2026-09-13;Dewi L.;;55;FASHION;kredit;REGULER;3;JUTA IDR;1.68;30.9;88.4;Pelanggan lama
+TRX-10291;2026-05-25;Siti A.;;20;Kebutuhan Rumah;e-Wallet;PLATINUM;6;JUTA IDR;0.12;;80.8;Transaksi normal
+TRX-10292;2026-08-22;Dewi L.;;35;Kebutuhan Rumah;Kredit;Silver;6;JUTA IDR;3.97;28.7;45.3;Transaksi normal
+TRX-10293;2026-08-08;Rudi H.;;40;Fashion;tunai;REGULER;3;USD;242.19;21;72.9;Transaksi normal
+TRX-10294;2026-10-07;Andi P.;;25;kesehatan;Kredit;REGULER;8;IDR;3525000;24;;Promo akhir pekan
+TRX-10295;2026-10-16;Maya K.;;24;Kebutuhan Rumah;tunai;Platinum;10;RIBU IDR;3900;22.2;32.4;Pelanggan lama
+TRX-10296;2026-07-11;Budi S.;;61;Kesehatan;TRANSFER;Silver;3;USD;70.94;;42.7;Pelanggan lama
+TRX-10297;2026-05-14;Dewi L.;;63;kesehatan;  tunai ;Reguler;8;RIBU IDR;1480;21.2;92.7;Promo akhir pekan
+TRX-10298;2026-09-06;Siti A.;;51;ELEKTRONIK;  tunai ;PLATINUM;1;RIBU IDR;1600;11.2;58.6;Diskon voucher
+TRX-10299;2026-09-15;Dewi L.;;19;KESEHATAN;kredit;reguler;2;USD;49.38;27.9;;Diskon voucher
+TRX-10300;2026-09-16;Maya K.;;40;Elektronik;E-WALLET;Reguler;3;JUTA IDR;0.21;16.3;87;Pembelian grosir
+TRX-10301;2026-06-06;Andi P.;;62;ELEKTRONIK;kredit;GOLD;1;RIBU IDR;2580;;74.8;Transaksi normal
+TRX-10302;2026-06-01;Siti A.;;43;Fashion;E-Wallet;Gold;10;JUTA IDR;3.435;18.4;23.2;Pembelian grosir
+TRX-10303;2026-05-19;Rudi H.;;44;Kebutuhan Rumah;e-wallet;REGULER;7;JUTA IDR;1.9;14.9;98.5;-
+TRX-10304;2026-08-13;Maya K.;;62;kebutuhan rumah;  tunai ;gold;5;JUTA IDR;0.145;15.1;;-
+TRX-10305;2026-02-01;Dewi L.;;33;elektronik;tunai;Platinum;7;RIBU IDR;1240;17.5;41.2;-
+TRX-10306;2026-02-09;Maya K.;;41;kesehatan;TUNAI;Gold;7;RIBU IDR;130;;45.8;Pembelian grosir
+TRX-10307;2026-06-06;Andi P.;;32;KEBUTUHAN RUMAH; transfer ;REGULER;7;IDR;1670000;8.4;61.8;Pembelian grosir
+TRX-10308;2026-01-03;Dewi L.;;24;elektronik;KREDIT;Gold;8;JUTA IDR;0.515;4.5;89.3;Pelanggan lama
+TRX-10309;2026-07-03;Siti A.;;60;Kebutuhan Rumah;KREDIT;platinum;4;IDR;3125000;13.7;;-
+TRX-10310;2026-09-10;Maya K.;;46;ELEKTRONIK;Tunai;silver;3;RIBU IDR;1070;18.1;23.8;Promo akhir pekan
+TRX-10311;2026-07-13;Siti A.;;52;FASHION;TRANSFER;platinum;6;JUTA IDR;0.775;;96.9;Transaksi normal
+TRX-10312;2026-10-14;Rudi H.;;40;FASHION;Kredit;Platinum;4;RIBU IDR;965;30.6;25.4;-
+TRX-10313;2026-01-11;Maya K.;;36;Kebutuhan Rumah;Kredit;Reguler;4;USD;60.94;8;47.2;Pembelian grosir
+TRX-10314;2026-07-05;Rudi H.;;28;fashion;transfer;Silver;7;USD;216.25;23.1;;Pembelian grosir
+TRX-10315;2026-06-06;Budi S.;;62;KEBUTUHAN RUMAH;Kredit;PLATINUM;6;USD;106.56;28.8;45.1;Promo akhir pekan
+TRX-10316;2026-05-22;Budi S.;;20;fashion;Transfer;Reguler;4;JUTA IDR;2.07;;89.7;-
+TRX-10317;2026-06-07;Maya K.;;63;Elektronik;transfer;Platinum;6;IDR;3750000;22.5;41;Pelanggan lama
+TRX-10318;2026-08-12;Maya K.;;62;KEBUTUHAN RUMAH;TRANSFER;reguler;2;IDR;1755000;31.8;86.6;Pelanggan lama
+TRX-10319;2026-09-21;Andi P.;;27;Kesehatan; transfer ;REGULER;3;USD;19.06;19.6;;Promo akhir pekan
+TRX-10320;2026-10-22;Budi S.;;24;kebutuhan rumah;kredit;gold;8;IDR;3405000;28.8;64.8;Pembelian grosir
+TRX-10321;2026-08-28;Rudi H.;;31;kebutuhan rumah;Kredit;Gold;2;JUTA IDR;3.965;;89.4;-
+TRX-10322;2026-03-19;Dewi L.;;58;ELEKTRONIK;TRANSFER;platinum;8;IDR;2840000;16.5;89.8;Diskon voucher
+TRX-10323;2026-10-23;Maya K.;;31;FASHION;E-Wallet;REGULER;7;IDR;2810000;11.9;64.2;Pembelian grosir
+TRX-10324;2026-09-28;Dewi L.;;62;elektronik;  tunai ;reguler;3;JUTA IDR;2.17;20.9;;Pembelian grosir
+TRX-10325;2026-03-15;Budi S.;;43;FASHION;e-wallet;Platinum;1;USD;237.81;25.4;36.5;Diskon voucher
+TRX-10326;2026-04-19;Dewi L.;;64;ELEKTRONIK;KREDIT;PLATINUM;1;IDR;3595000;;28.3;Pelanggan lama
+TRX-10327;2026-08-05;Siti A.;;60;Kebutuhan Rumah;transfer;Silver;9;USD;80.94;15.8;38.7;Transaksi normal
+TRX-10328;2026-01-07;Budi S.;;49;Kesehatan; transfer ;Gold;2;IDR;3580000;5.2;98.5;Transaksi normal
+TRX-10329;2026-06-25;Rudi H.;;22;Elektronik;tunai;Reguler;3;JUTA IDR;3.875;3.2;;Transaksi normal
+TRX-10330;2026-05-09;Maya K.;;36;Fashion;transfer;Reguler;8;USD;164.69;18.7;42.8;-
+TRX-10331;2026-02-21;Budi S.;;54;kebutuhan rumah;TUNAI;platinum;4;IDR;120000;;41.8;-
+TRX-10332;2026-08-23;Siti A.;;49;ELEKTRONIK;TRANSFER;Gold;9;IDR;3360000;24;63.2;Pelanggan lama
+TRX-10333;2026-02-28;Budi S.;;26;Fashion;E-Wallet;Silver;6;USD;254.38;22.1;65.1;-
+TRX-10334;2026-02-07;Budi S.;;24;Kebutuhan Rumah;TUNAI ;Silver;1;JUTA IDR;4.18;6.8;;Diskon voucher
+TRX-10335;2026-07-05;Budi S.;;36;fashion;TRANSFER;silver;1;IDR;605000;21.4;76.2;Pembelian grosir
+TRX-10336;2026-06-05;Budi S.;;57;kesehatan;TUNAI ;Reguler;6;IDR;840000;;35.1;Pelanggan lama
+TRX-10337;2026-04-18;Rudi H.;;52;KESEHATAN;TUNAI ;REGULER;3;JUTA IDR;2.545;21.4;79;Pelanggan lama
+TRX-10338;2026-02-17;Maya K.;;45;ELEKTRONIK;Kredit;platinum;5;JUTA IDR;4.1;20;63.1;Promo akhir pekan
+TRX-10339;2026-08-07;Maya K.;;33;kesehatan;e-wallet;Platinum;10;IDR;1605000;4.2;;Transaksi normal
+TRX-10340;2026-06-27;Rudi H.;;36;elektronik;e-wallet;gold;8;RIBU IDR;4215;28.6;57.4;Transaksi normal
+TRX-10341;2026-03-11;Dewi L.;;45;FASHION;E-Wallet;silver;9;USD;141.88;;86.4;Diskon voucher
+TRX-10342;2026-04-17;Budi S.;;46;Elektronik;kredit;silver;10;JUTA IDR;0.41;11;52.3;Promo akhir pekan
+TRX-10343;2026-08-12;Siti A.;;49;Fashion;TRANSFER;PLATINUM;3;USD;166.56;15.6;84.7;-
+TRX-10344;2026-06-01;Dewi L.;;41;KEBUTUHAN RUMAH;e-Wallet;Silver;5;IDR;4325000;17.5;;Pelanggan lama
+TRX-10345;2026-09-18;Maya K.;;54;Kebutuhan Rumah;  tunai ;Gold;1;JUTA IDR;1.89;7.6;21.6;Transaksi normal
+TRX-10346;2026-10-23;Maya K.;;39;FASHION;E-Wallet;Silver;1;USD;187.81;;48.2;Pelanggan lama
+TRX-10347;2026-01-21;Rudi H.;;19;elektronik;E-WALLET;Platinum;7;JUTA IDR;4.145;14.5;98.7;Promo akhir pekan
+TRX-10348;2026-10-23;Budi S.;;49;kesehatan;e-wallet;Reguler;10;RIBU IDR;920;21.9;37.3;Diskon voucher
+TRX-10349;2026-07-10;Maya K.;;44;elektronik;KREDIT;REGULER;6;RIBU IDR;2800;9.8;;Pembelian grosir
+TRX-10350;2026-05-03;Andi P.;;55;kebutuhan rumah;kredit;REGULER;6;IDR;1155000;31.8;74.7;Diskon voucher
+TRX-10351;2026-01-01;Andi P.;;30;Kebutuhan Rumah;E-WALLET;gold;3;IDR;2690000;;70.5;-
+TRX-10352;2026-09-06;Maya K.;;32;Kebutuhan Rumah;Kredit;silver;8;RIBU IDR;4135;20.6;51.6;Transaksi normal
+TRX-10353;2026-01-09;Siti A.;;49;Elektronik;TRANSFER;Silver;9;IDR;3010000;23.4;38.8;Promo akhir pekan
+TRX-10354;2026-06-16;Budi S.;;;Fashion; transfer ;Silver;10;JUTA IDR;0.325;10.1;58.8;Transaksi normal
+TRX-10355;2026-06-07;Andi P.;;21;kebutuhan rumah;TUNAI;Reguler;4;JUTA IDR;3.145;10.7;25.3;Transaksi normal
+TRX-10356;2026-07-19;Budi S.;;58;Fashion;e-wallet;Silver;8;RIBU IDR;2515;;80.3;Pembelian grosir
+TRX-10357;2026-04-18;Budi S.;;33;kebutuhan rumah;transfer;SILVER;9;JUTA IDR;1.51;21.4;81.1;Transaksi normal
+TRX-10358;2026-07-01;Siti A.;;60;kesehatan;e-Wallet;SILVER;9;RIBU IDR;4280;15.3;49.9;Promo akhir pekan
+TRX-10359;2026-06-03;Andi P.;;44;elektronik;Kredit;silver;6;IDR;1680000;19.9;;Diskon voucher
+TRX-10360;2026-10-14;Budi S.;;44;kesehatan;e-Wallet;Silver;10;IDR;500000;3.3;30.3;Pelanggan lama
+TRX-10361;2026-02-24;Andi P.;;63;kebutuhan rumah;e-wallet;REGULER;9;IDR;2815000;;85.1;Pembelian grosir
+TRX-10362;2026-07-24;Budi S.;;44;FASHION;kredit;gold;2;RIBU IDR;4150;17.4;35.9;-
+TRX-10363;2026-10-04;Maya K.;;23;KESEHATAN;  tunai ;Reguler;5;RIBU IDR;4400;5.9;75.8;Pembelian grosir
+TRX-10364;2026-10-16;Budi S.;;49;Kesehatan;Tunai;GOLD;9;RIBU IDR;1295;22.4;;-
+TRX-10365;2026-06-28;Andi P.;;28;kesehatan;e-wallet;REGULER;9;IDR;3410000;29.1;83.1;Pembelian grosir
+TRX-10366;2026-04-18;Andi P.;;37;Kesehatan;TUNAI ;Gold;5;RIBU IDR;1685;;74.1;Pelanggan lama
+TRX-10367;2026-08-25;Budi S.;;36;kebutuhan rumah;TUNAI;Reguler;1;RIBU IDR;1775;12.3;67.7;Transaksi normal
+TRX-10368;2026-09-13;Andi P.;;22;FASHION;TUNAI ;GOLD;3;USD;195.63;31.2;31.7;Promo akhir pekan
+TRX-10369;2026-01-22;Rudi H.;;50;kesehatan;Tunai;SILVER;10;RIBU IDR;920;24.3;;Diskon voucher
+TRX-10370;2026-08-06;Siti A.;;35;elektronik;E-Wallet;Silver;6;IDR;435000;6.5;33.5;Promo akhir pekan
+TRX-10371;2026-01-21;Siti A.;;43;Kebutuhan Rumah;TUNAI ;Reguler;1;USD;59.38;;90;Transaksi normal
+TRX-10372;2026-09-10;Rudi H.;;31;Kebutuhan Rumah;E-Wallet;reguler;6;JUTA IDR;0.72;6.7;26.1;Pelanggan lama
+TRX-10373;2026-08-12;Siti A.;;28;KEBUTUHAN RUMAH;TRANSFER;Gold;4;USD;233.13;4.4;25.8;Transaksi normal
+TRX-10374;2026-08-04;Andi P.;;34;kesehatan;kredit;SILVER;9;USD;18.13;25.1;;Diskon voucher
+TRX-10375;2026-06-05;Andi P.;;29;FASHION; transfer ;Silver;9;RIBU IDR;245;9.8;99.6;Transaksi normal
+TRX-10376;2026-10-02;Andi P.;;42;kesehatan;E-Wallet;PLATINUM;2;IDR;4230000;;32.6;Promo akhir pekan
+TRX-10377;2026-06-24;Siti A.;;36;elektronik;TUNAI;platinum;4;RIBU IDR;1785;19.2;97;Promo akhir pekan
+TRX-10378;2026-10-15;Dewi L.;;22;kesehatan; transfer ;Gold;1;RIBU IDR;4090;24.8;74.2;Transaksi normal
+TRX-10379;2026-05-09;Maya K.;;41;elektronik; transfer ;GOLD;10;IDR;1405000;17.6;;Pembelian grosir
+TRX-10380;2026-06-18;Budi S.;;25;elektronik;tunai;Gold;7;IDR;3665000;11;58.7;Pelanggan lama
+TRX-10381;2026-08-23;Siti A.;;50;Kebutuhan Rumah;Tunai;gold;5;JUTA IDR;0.505;;99.1;Diskon voucher
+TRX-10382;2026-08-27;Rudi H.;;29;ELEKTRONIK;kredit;REGULER;3;RIBU IDR;1680;30.3;58.8;Transaksi normal
+TRX-10383;2026-03-05;Siti A.;;31;elektronik;e-Wallet;REGULER;6;IDR;280000;29.5;36.7;Promo akhir pekan
+TRX-10384;2026-04-27;Rudi H.;;48;elektronik;Transfer;REGULER;7;IDR;105000;21.8;;Pelanggan lama
+TRX-10385;2026-09-27;Rudi H.;;51;Elektronik;transfer;REGULER;7;JUTA IDR;0.65;20.3;97;-
+TRX-10386;2026-05-08;Andi P.;;35;kebutuhan rumah;KREDIT;SILVER;8;RIBU IDR;1640;;60;-
+TRX-10387;2026-01-23;Budi S.;;35;Kebutuhan Rumah; transfer ;Reguler;4;IDR;1730000;9.4;70.8;Promo akhir pekan
+TRX-10388;2026-01-19;Rudi H.;;24;KESEHATAN; transfer ;REGULER;1;JUTA IDR;0.66;7.3;92;Promo akhir pekan
+TRX-10389;2026-10-13;Dewi L.;;27;KEBUTUHAN RUMAH;Kredit;Reguler;6;IDR;3025000;8.6;;-
+TRX-10390;2026-05-19;Siti A.;;39;FASHION;tunai;silver;3;IDR;2475000;15.1;21.5;Diskon voucher
+TRX-10391;2026-04-24;Budi S.;;38;elektronik;TUNAI;gold;5;IDR;4240000;;69.9;-
+TRX-10392;2026-09-13;Maya K.;;52;KEBUTUHAN RUMAH;E-Wallet;SILVER;5;USD;175;20.7;26.1;Pelanggan lama
+TRX-10393;2026-08-09;Siti A.;;21;Fashion;  tunai ;REGULER;4;JUTA IDR;4.135;20.1;69.4;Pembelian grosir
+TRX-10394;2026-02-18;Maya K.;;43;kesehatan;transfer;Reguler;6;IDR;1750000;28;;Transaksi normal
+TRX-10395;2026-06-11;Maya K.;;50;ELEKTRONIK;E-WALLET;REGULER;10;IDR;4125000;17.7;26.6;Pembelian grosir
+TRX-10396;2026-01-17;Rudi H.;;38;Fashion;Kredit;GOLD;4;JUTA IDR;1.335;;72.6;-
+TRX-10397;2026-07-19;Andi P.;;50;Fashion;kredit;reguler;8;IDR;1615000;4;72.6;Diskon voucher
+TRX-10398;2026-05-12;Siti A.;;63;ELEKTRONIK;transfer;Gold;5;IDR;1985000;19.6;36.7;Diskon voucher
+TRX-10399;2026-06-08;Budi S.;;34;KEBUTUHAN RUMAH;E-Wallet;Reguler;2;USD;194.69;9.9;;Transaksi normal
+TRX-10400;2026-10-02;Siti A.;;34;KESEHATAN;e-Wallet;SILVER;9;RIBU IDR;2865;20.4;57.4;Promo akhir pekan
+TRX-10401;2026-03-23;Maya K.;;24;kebutuhan rumah;tunai;platinum;1;RIBU IDR;2225;;37.5;Promo akhir pekan
+TRX-10402;2026-02-18;Dewi L.;;63;FASHION;TUNAI;GOLD;10;IDR;4450000;26.9;67.2;Diskon voucher
+TRX-10403;2026-04-26;Budi S.;;22;ELEKTRONIK;Kredit;gold;9;IDR;3270000;27.7;89.4;Pembelian grosir
+TRX-10404;2026-06-26;Maya K.;;43;KEBUTUHAN RUMAH;E-WALLET;PLATINUM;3;IDR;1265000;20.9;;Pembelian grosir
+TRX-10405;2026-03-06;Andi P.;;31;elektronik;TUNAI ;REGULER;8;IDR;3360000;18.9;63.6;Pelanggan lama
+TRX-10406;2026-08-15;Maya K.;;32;Kesehatan;Kredit;Silver;5;IDR;445000;;43.9;Transaksi normal
+TRX-10407;2026-07-07;Rudi H.;;54;Kesehatan;TUNAI ;Silver;5;IDR;3375000;3.1;91.5;Promo akhir pekan
+TRX-10408;2026-07-21;Maya K.;;20;ELEKTRONIK;TUNAI ;GOLD;2;RIBU IDR;4485;5.4;73;Pelanggan lama
+TRX-10409;2026-01-02;Budi S.;;22;fashion;KREDIT;platinum;10;JUTA IDR;1.395;15.8;;Diskon voucher
+TRX-10410;2026-10-16;Andi P.;;50;Elektronik;TUNAI ;SILVER;2;JUTA IDR;3.225;12.1;85.6;Transaksi normal
+TRX-10411;2026-05-17;Maya K.;;48;KESEHATAN; transfer ;silver;10;IDR;4050000;;82.8;Diskon voucher
+TRX-10412;2026-07-17;Maya K.;;39;elektronik;;Gold;6;IDR;1580000;10.5;44.4;-
+TRX-10413;2026-01-12;Siti A.;;39;FASHION;  tunai ;SILVER;2;RIBU IDR;3010;20.3;77.3;Diskon voucher
+TRX-10414;2026-02-28;Budi S.;;43;kesehatan;transfer;Silver;6;JUTA IDR;2.26;5.1;;Pelanggan lama
+TRX-10415;2026-02-17;Siti A.;;22;Kebutuhan Rumah; transfer ;Gold;5;JUTA IDR;0.47;31.8;30;Pelanggan lama
+TRX-10416;2026-08-19;Dewi L.;;34;kesehatan;transfer;Reguler;2;JUTA IDR;0.94;;69.1;Transaksi normal
+TRX-10417;2026-06-02;Maya K.;;42;Kebutuhan Rumah;E-WALLET;SILVER;2;JUTA IDR;1.645;7.2;78.6;Transaksi normal
+TRX-10418;2026-07-18;Siti A.;;60;Kesehatan;KREDIT;Reguler;9;RIBU IDR;1270;6.1;69.3;Transaksi normal
+TRX-10419;2026-09-06;Dewi L.;;62;ELEKTRONIK;TRANSFER;Reguler;7;IDR;2435000;20.7;;Diskon voucher
+TRX-10420;2026-07-27;Andi P.;;41;ELEKTRONIK;e-Wallet;Reguler;1;IDR;1895000;16.8;81.2;Pelanggan lama
+TRX-10421;2026-05-22;Budi S.;;43;elektronik;Transfer;reguler;2;USD;208.44;;57.1;Diskon voucher
+TRX-10422;2026-08-18;Maya K.;;48;KEBUTUHAN RUMAH;e-Wallet;GOLD;10;IDR;3675000;31.2;88.6;Diskon voucher
+TRX-10423;2026-08-26;Maya K.;;51;Fashion;Kredit;Platinum;7;IDR;3640000;17.3;44.9;Transaksi normal
+TRX-10424;2026-01-11;Rudi H.;;52;ELEKTRONIK;KREDIT;SILVER;8;RIBU IDR;930;24.3;;Transaksi normal
+TRX-10425;2026-09-13;Andi P.;;62;Kesehatan;Kredit;Reguler;10;RIBU IDR;2400;18.1;87;Pelanggan lama
+TRX-10426;2026-06-07;Andi P.;;56;Elektronik;E-Wallet;platinum;6;RIBU IDR;2125;;99.2;-
+TRX-10427;2026-06-15;Rudi H.;;51;KEBUTUHAN RUMAH;Tunai;platinum;6;IDR;855000;9;59.2;Pelanggan lama
+TRX-10428;2026-05-10;Maya K.;;19;elektronik;TUNAI ;platinum;3;RIBU IDR;2605;12.2;59.4;-
+TRX-10429;2026-03-11;Budi S.;;47;Kesehatan;Kredit;SILVER;2;JUTA IDR;0.19;31.8;;Transaksi normal
+TRX-10430;2026-04-13;Siti A.;;27;elektronik;transfer;Gold;6;RIBU IDR;1570;24.3;46.7;Transaksi normal
+TRX-10431;2026-10-28;Maya K.;;40;kebutuhan rumah;TUNAI ;SILVER;10;IDR;3665000;;74.6;-
+TRX-10432;2026-10-27;Dewi L.;;35;KESEHATAN;e-Wallet;Gold;4;JUTA IDR;1.82;12;47.7;Transaksi normal
+TRX-10433;2026-07-16;Dewi L.;;36;FASHION;e-wallet;Silver;3;RIBU IDR;1340;30.5;82.8;Diskon voucher
+TRX-10434;2026-06-11;Rudi H.;;54;FASHION;E-WALLET;silver;3;IDR;650000;28.7;;Diskon voucher
+TRX-10435;2026-06-15;Dewi L.;;48;Fashion;tunai;Gold;7;JUTA IDR;4.01;6.9;85.9;Promo akhir pekan
+TRX-10436;2026-01-09;Budi S.;LOT-409-C;28;fashion;Transfer;PLATINUM;5;JUTA IDR;2.44;;97.7;Pelanggan lama
+TRX-10437;2026-07-03;Dewi L.;LOT-790-A;26;Kesehatan;E-WALLET;REGULER;6;JUTA IDR;3.77;8.3;39;Promo akhir pekan
+TRX-10438;2026-01-08;Siti A.;LOT-452-A;22;ELEKTRONIK;E-WALLET;REGULER;8;IDR;250000;10.4;22.9;-
+TRX-10439;2026-09-22;Budi S.;LOT-167-A;41;Kesehatan;e-wallet;Gold;2;USD;184.38;11.8;;Diskon voucher
+TRX-10440;2026-06-26;Budi S.;LOT-713-B;43;kesehatan;Tunai;SILVER;2;IDR;2735000;3.4;87;Transaksi normal
+TRX-10441;2026-10-08;Andi P.;LOT-998-B;62;elektronik;KREDIT;PLATINUM;10;IDR;3810000;;49;Pelanggan lama
+TRX-10442;2026-07-18;Rudi H.;LOT-591-B;40;Fashion;e-wallet;REGULER;1;USD;22.19;19.7;31.4;Pembelian grosir
+TRX-10443;2026-04-25;Rudi H.;LOT-152-B;58;elektronik;TUNAI;reguler;4;JUTA IDR;4.145;11.4;64.3;Pelanggan lama
+TRX-10444;2026-05-13;Siti A.;LOT-662-C;32;FASHION;Transfer;silver;6;IDR;4065000;3.2;;Promo akhir pekan
+TRX-10445;2026-07-07;Rudi H.;LOT-373-B;30;ELEKTRONIK;TUNAI;Platinum;3;RIBU IDR;4265;30.7;99.8;Pembelian grosir
+TRX-10446;2026-05-07;Budi S.;LOT-299-A;35;KESEHATAN;tunai;reguler;1;IDR;1675000;;63.3;Pelanggan lama
+TRX-10447;2026-01-10;Siti A.;LOT-542-B;37;ELEKTRONIK;e-wallet;SILVER;10;RIBU IDR;2400;14.2;23.6;Promo akhir pekan
+TRX-10448;2026-05-02;Budi S.;LOT-295-B;37;kebutuhan rumah;KREDIT;SILVER;8;IDR;2895000;30.9;33.9;Promo akhir pekan
+TRX-10449;2026-02-22;Rudi H.;LOT-663-B;22;FASHION;e-Wallet;silver;1;USD;96.88;14.1;;Pembelian grosir
+TRX-10450;2026-02-08;Andi P.;LOT-953-A;45;elektronik;e-Wallet;GOLD;10;JUTA IDR;1.165;26.8;72.3;-
+TRX-10451;2026-04-12;Maya K.;LOT-702-B;41;FASHION;transfer;REGULER;10;JUTA IDR;2.24;;38.5;Pembelian grosir
+TRX-10452;2026-09-07;Andi P.;LOT-896-A;38;Kesehatan;E-Wallet;gold;2;USD;160.94;16.7;98.6;Promo akhir pekan
+TRX-10453;2026-08-03;Budi S.;LOT-483-B;35;Fashion; transfer ;GOLD;10;JUTA IDR;2.975;5.7;51.2;Pembelian grosir
+TRX-10454;2026-03-26;Dewi L.;LOT-113-A;35;Kebutuhan Rumah;Tunai;gold;10;RIBU IDR;2875;27.7;;Promo akhir pekan
+TRX-10455;2026-01-12;Siti A.;LOT-509-B;52;KESEHATAN;E-WALLET;REGULER;6;IDR;870000;24.9;23.2;Promo akhir pekan
+TRX-10456;2026-05-21;Dewi L.;LOT-708-C;30;Kesehatan;e-wallet;gold;5;RIBU IDR;2800;;57.8;Transaksi normal
+TRX-10457;2026-07-05;Budi S.;LOT-665-A;52;KEBUTUHAN RUMAH;E-Wallet;silver;9;IDR;2620000;6.6;28.8;Diskon voucher
+TRX-10458;2026-02-19;Budi S.;LOT-269-A;43;FASHION;e-Wallet;platinum;6;RIBU IDR;640;26.1;59.9;Promo akhir pekan
+TRX-10459;2026-03-01;Andi P.;LOT-398-B;33;kesehatan;transfer;platinum;2;USD;137.19;10.9;;-
+TRX-10460;2026-01-25;Rudi H.;LOT-459-C;23;Fashion;Kredit;SILVER;1;IDR;3855000;6.5;42.6;Pelanggan lama
+TRX-10461;2026-06-07;Rudi H.;LOT-345-C;45;kesehatan;e-wallet;SILVER;6;USD;188.75;;86.6;-
+TRX-10462;2026-04-07;Dewi L.;LOT-791-B;23;KEBUTUHAN RUMAH;  tunai ;SILVER;9;IDR;1550000;26.4;80.1;Pembelian grosir
+TRX-10463;2026-02-23;Andi P.;LOT-668-A;29;KEBUTUHAN RUMAH;  tunai ;Reguler;2;IDR;2725000;13.1;58.1;Diskon voucher
+TRX-10464;2026-02-18;Andi P.;LOT-355-B;35;Fashion;TUNAI;gold;7;JUTA IDR;2.48;23.4;;Transaksi normal
+TRX-10465;2026-02-25;Budi S.;LOT-596-C;58;Kebutuhan Rumah;transfer;Reguler;1;IDR;405000;18.5;23.8;Promo akhir pekan
+TRX-10466;2026-05-09;Maya K.;LOT-488-A;42;KESEHATAN; transfer ;REGULER;2;RIBU IDR;265;;27.8;Transaksi normal
+TRX-10467;2026-04-16;Dewi L.;LOT-101-A;38;Kesehatan;KREDIT;platinum;1;USD;158.75;21;89.6;Pembelian grosir
+TRX-10468;2026-05-28;Andi P.;LOT-378-B;30;Fashion;e-Wallet;Platinum;10;IDR;125000;28.9;76.5;Pembelian grosir
+TRX-10469;2026-07-26;Maya K.;LOT-829-B;58;KEBUTUHAN RUMAH;KREDIT;gold;6;JUTA IDR;4.485;9.2;;Pelanggan lama
+TRX-10470;2026-05-02;Rudi H.;LOT-342-A;45;elektronik;e-wallet;Reguler;3;RIBU IDR;1565;19.5;40.6;Diskon voucher
+TRX-10471;2026-06-05;Siti A.;LOT-668-A;28;elektronik;TRANSFER;SILVER;6;IDR;2100000;;78.4;Pelanggan lama
+TRX-10472;2026-06-25;Siti A.;LOT-680-B;42;FASHION;KREDIT;reguler;5;IDR;2415000;22.1;75.6;Transaksi normal
+TRX-10473;2026-01-01;Dewi L.;LOT-715-B;36;fashion;e-wallet;PLATINUM;9;IDR;2545000;14.7;71.9;Diskon voucher
+TRX-10474;2026-09-19;Maya K.;LOT-216-C;29;FASHION;e-Wallet;reguler;1;JUTA IDR;1.195;8.6;;Pembelian grosir
+TRX-10475;2026-01-16;Rudi H.;LOT-570-B;27;FASHION;TRANSFER;silver;4;RIBU IDR;2090;15;24.7;Transaksi normal
+TRX-10476;2026-04-27;Dewi L.;LOT-908-A;45;kebutuhan rumah;transfer;gold;9;IDR;4500000;;70.6;-
+TRX-10477;2026-01-14;Maya K.;LOT-605-C;49;KESEHATAN;e-wallet;platinum;6;IDR;2515000;15.9;28.7;Transaksi normal
+TRX-10478;2026-07-17;Andi P.;LOT-225-B;41;elektronik;KREDIT;REGULER;6;IDR;3590000;21.4;52.3;-
+TRX-10479;2026-02-24;Maya K.;LOT-856-B;22;ELEKTRONIK;TUNAI ;Platinum;4;JUTA IDR;4.115;10.6;;Transaksi normal
+TRX-10480;2026-02-09;Dewi L.;LOT-904-B;22;Kebutuhan Rumah;TUNAI;GOLD;4;RIBU IDR;4395;10;65.7;-
+TRX-10481;2026-08-23;Budi S.;LOT-733-C;29;kesehatan;TUNAI ;reguler;6;IDR;2785000;;92.6;Transaksi normal
+TRX-10482;2026-01-22;Andi P.;LOT-909-A;49;KESEHATAN;e-wallet;GOLD;10;RIBU IDR;2525;17.5;26.3;Diskon voucher
+TRX-10483;2026-05-09;Rudi H.;LOT-139-A;64;kesehatan;  tunai ;silver;9;RIBU IDR;4235;4.4;65.1;Promo akhir pekan
+TRX-10484;2026-09-22;Andi P.;LOT-381-A;20;Kebutuhan Rumah;Transfer;reguler;2;RIBU IDR;3330;29;;Promo akhir pekan
+TRX-10485;2026-09-01;Andi P.;LOT-108-A;50;Kesehatan;Tunai;REGULER;9;IDR;3575000;15.3;91.8;-
+TRX-10486;2026-04-14;Maya K.;LOT-303-B;26;KEBUTUHAN RUMAH;TUNAI ;GOLD;7;JUTA IDR;3.43;;79.7;-
+TRX-10487;2026-10-23;Siti A.;LOT-701-A;60;kebutuhan rumah;Transfer;gold;8;RIBU IDR;880;13.5;49.3;Transaksi normal
+TRX-10488;2026-02-26;Andi P.;LOT-115-B;42;Kesehatan;KREDIT;SILVER;6;IDR;2295000;21.8;54;Diskon voucher
+TRX-10489;2026-02-03;Andi P.;LOT-143-B;36;fashion;TUNAI;platinum;1;USD;61.56;25.8;;-
+TRX-10490;2026-03-11;Rudi H.;LOT-479-A;42;Kebutuhan Rumah;e-Wallet;Gold;1;IDR;1210000;31.3;31.5;Promo akhir pekan
+TRX-10491;2026-03-04;Rudi H.;LOT-437-C;56;kesehatan;e-Wallet;Platinum;3;JUTA IDR;1.93;;91.3;Promo akhir pekan
+TRX-10492;2026-05-15;Rudi H.;LOT-694-A;45;Fashion; transfer ;REGULER;1;JUTA IDR;2.79;25.1;25.9;Transaksi normal
+TRX-10493;2026-06-25;Budi S.;LOT-973-B;20;fashion;TRANSFER;GOLD;8;IDR;4220000;12;43.1;Diskon voucher
+TRX-10494;2026-07-01;Budi S.;LOT-747-C;26;kebutuhan rumah;e-wallet;Reguler;6;RIBU IDR;365;22;;Pembelian grosir
+TRX-10495;2026-09-03;Andi P.;LOT-770-B;51;elektronik;kredit;Platinum;2;USD;52.5;9.8;52.9;Diskon voucher
+TRX-10496;2026-08-13;Dewi L.;LOT-130-C;59;fashion;TUNAI;Platinum;9;JUTA IDR;2.205;;53.8;Pelanggan lama
+TRX-10497;2026-10-24;Maya K.;LOT-173-B;26;Kesehatan;E-Wallet;PLATINUM;5;JUTA IDR;3.1;17.6;41.6;Pembelian grosir
+TRX-10498;2026-03-10;Rudi H.;LOT-671-A;21;elektronik;E-Wallet;silver;7;RIBU IDR;140;4.6;43.8;Diskon voucher
+TRX-10499;2026-10-10;Rudi H.;LOT-915-A;48;Kebutuhan Rumah;KREDIT;PLATINUM;8;RIBU IDR;1920;29.6;;Pembelian grosir
+TRX-10500;2026-03-05;Budi S.;LOT-792-C;61;Kebutuhan Rumah;KREDIT;SILVER;3;JUTA IDR;4.275;30.1;56.7;Pelanggan lama
+TRX-10501;2026-10-22;Andi P.;LOT-173-A;62;fashion;Kredit;SILVER;4;IDR;160000;;53.1;Pembelian grosir
+TRX-10502;2026-01-17;Dewi L.;LOT-774-B;41;Fashion;TUNAI;GOLD;8;USD;219.06;9.7;50;Pelanggan lama
+TRX-10503;2026-05-08;Dewi L.;LOT-591-A;53;FASHION;E-WALLET;Reguler;7;RIBU IDR;3625;12.8;70.6;Transaksi normal
+TRX-10504;2026-01-04;Siti A.;LOT-691-B;37;Elektronik;KREDIT;Gold;4;JUTA IDR;1.19;18.9;;Transaksi normal
+TRX-10505;2026-01-23;Budi S.;LOT-954-B;43;fashion;E-Wallet;Platinum;4;JUTA IDR;1.52;6.1;62.6;Transaksi normal
+TRX-10506;2026-09-18;Maya K.;LOT-251-C;26;fashion;Kredit;Silver;1;USD;198.75;;36.9;Transaksi normal
+TRX-10507;2026-07-12;Dewi L.;LOT-976-A;55;elektronik; transfer ;GOLD;3;RIBU IDR;2985;6.6;23.6;Diskon voucher
+TRX-10508;2026-09-10;Rudi H.;LOT-545-B;59;Elektronik;e-Wallet;REGULER;3;JUTA IDR;1.39;6.8;74;-
+TRX-10509;2026-09-16;Dewi L.;LOT-137-A;51;elektronik;kredit;Platinum;3;USD;167.81;27.2;;Pembelian grosir
+TRX-10510;2026-02-05;Dewi L.;LOT-657-A;41;fashion;Transfer;Platinum;8;RIBU IDR;4300;21.2;45.4;Promo akhir pekan
+TRX-10511;2026-08-06;Dewi L.;LOT-119-B;44;Fashion;e-Wallet;Silver;5;IDR;3575000;;98.9;Transaksi normal
+TRX-10512;2026-04-09;Andi P.;LOT-295-C;40;ELEKTRONIK;  tunai ;Platinum;9;JUTA IDR;3.155;29.3;60.6;Transaksi normal
+TRX-10513;2026-09-04;Budi S.;LOT-174-C;42;elektronik;Transfer;reguler;7;IDR;3225000;18.9;86.8;Transaksi normal
+TRX-10514;2026-01-03;Maya K.;LOT-641-C;26;FASHION;E-Wallet;platinum;3;IDR;2295000;12.7;;Diskon voucher
+TRX-10515;2026-02-21;Maya K.;LOT-528-B;52;elektronik;kredit;REGULER;6;RIBU IDR;4305;22.5;62.6;Pembelian grosir
+TRX-10516;2026-07-05;Dewi L.;LOT-767-B;51;ELEKTRONIK;Tunai;platinum;4;IDR;2415000;;85.6;Pembelian grosir
+TRX-10517;2026-01-17;Siti A.;LOT-912-C;35;fashion; transfer ;GOLD;1;JUTA IDR;1.025;16;44.6;Promo akhir pekan
+TRX-10518;2026-05-24;Rudi H.;LOT-999-C;23;KESEHATAN;TUNAI ;Platinum;5;JUTA IDR;1.205;27.5;72;Pelanggan lama
+TRX-10519;2026-06-14;Budi S.;LOT-164-A;45;Elektronik;Tunai;Gold;3;JUTA IDR;1.675;4.8;;Promo akhir pekan
+TRX-10520;2026-01-11;Dewi L.;LOT-531-C;44;KESEHATAN;Transfer;SILVER;5;USD;113.13;3.9;95.6;Pembelian grosir
+TRX-10521;2026-03-02;Maya K.;LOT-939-C;61;elektronik;TUNAI;silver;3;USD;150.31;;21.7;Pembelian grosir
+TRX-10522;2026-10-25;Andi P.;LOT-835-B;63;Kebutuhan Rumah;tunai;Platinum;1;USD;133.44;13.6;65.3;Pelanggan lama
+TRX-10523;2026-06-27;Budi S.;LOT-567-B;25;fashion;TUNAI;Silver;5;IDR;3170000;22.2;79.5;Promo akhir pekan
+TRX-10524;2026-03-26;Rudi H.;LOT-271-C;44;Kebutuhan Rumah;TUNAI;Reguler;10;IDR;1950000;3.1;25.8;Pelanggan lama
+TRX-10525;2026-07-04;Budi S.;LOT-822-C;47;Kesehatan;E-WALLET;gold;2;JUTA IDR;2.08;26.7;68.8;Pelanggan lama
+TRX-10526;2026-09-18;Budi S.;LOT-350-C;40;kesehatan;E-Wallet;Silver;3;RIBU IDR;1840;15;58;Diskon voucher
+TRX-10527;2026-05-27;Rudi H.;LOT-483-B;43;Kebutuhan Rumah;Transfer;reguler;2;IDR;3450000;8.7;46.7;Promo akhir pekan
+TRX-10528;2026-03-24;Budi S.;LOT-948-B;49;ELEKTRONIK;TRANSFER;Platinum;5;RIBU IDR;3550;11.7;73.4;Pembelian grosir
+TRX-10529;2026-03-03;Rudi H.;LOT-793-A;35;kebutuhan rumah;Kredit;Gold;2;IDR;4305000;3.9;78.3;Pembelian grosir
+TRX-10530;2026-03-23;Andi P.;LOT-315-C;41;KESEHATAN;Tunai;GOLD;6;RIBU IDR;1200;8.6;76.9;Promo akhir pekan
+TRX-10531;2026-01-28;Rudi H.;LOT-988-B;58;Kesehatan;kredit;platinum;9;JUTA IDR;2.04;24.1;28.5;Promo akhir pekan
+TRX-10532;2026-10-11;Andi P.;LOT-108-B;40;KESEHATAN;transfer;platinum;10;USD;85;5.5;99.8;Transaksi normal
+TRX-10533;2026-09-17;Siti A.;LOT-480-C;55;ELEKTRONIK;e-Wallet;Gold;3;JUTA IDR;4.23;31.3;31.8;Pembelian grosir
+TRX-10534;2026-04-07;Rudi H.;LOT-362-C;28;FASHION;kredit;Silver;9;RIBU IDR;3605;18.5;58.2;-
+TRX-10535;2026-10-16;Andi P.;LOT-338-C;51;KESEHATAN;KREDIT;Platinum;10;IDR;1505000;7.3;54.3;Pelanggan lama
+TRX-10002;2026-06-20;Dewi L.;;57;ELEKTRONIK;E-WALLET;REGULER;3;IDR;370000;8.4;62.4;Transaksi normal
+TRX-10019;2026-06-23;Dewi L.;;23;ELEKTRONIK;TUNAI ;Gold;7;JUTA IDR;2.57;31.4;;Pelanggan lama
+TRX-10036;2026-09-13;Maya K.;;26;fashion;E-Wallet;REGULER;2;RIBU IDR;1150;;70.8;-
+TRX-10053;2026-02-06;Rudi H.;;58;kesehatan;  tunai ;Gold;6;JUTA IDR;3.72;9.1;87.3;-
+TRX-10070;2026-01-24;Rudi H.;;31;Elektronik;e-Wallet;Silver;2;IDR;1355000;21.1;78.7;-
+TRX-10087;2026-10-14;Andi P.;;64;KEBUTUHAN RUMAH;tunai;reguler;1;IDR;250000;8.5;77.3;Pelanggan lama
+TRX-10104;2026-02-18;Budi S.;;21;KESEHATAN;  tunai ;SILVER;3;IDR;2535000;18.9;;Pembelian grosir
+TRX-10121;2026-03-16;Rudi H.;;34;FASHION;kredit;silver;2;IDR;895000;;44.1;-
+TRX-10138;2026-06-02;Maya K.;;55;kebutuhan rumah;Kredit;GOLD;2;JUTA IDR;3.695;19.7;32.1;Pelanggan lama
+TRX-10155;2026-06-27;Andi P.;;44;kesehatan;e-Wallet;PLATINUM;1;IDR;310000;24.4;98.7;Diskon voucher
+TRX-10172;2026-07-03;Dewi L.;;51;fashion;Tunai;platinum;3;USD;273.13;5.2;27.1;Transaksi normal
+TRX-10189;2026-05-12;Siti A.;;52;KESEHATAN;Kredit;reguler;6;USD;256.25;30.7;;-
+TRX-10206;2026-04-01;Maya K.;;23;kebutuhan rumah;TUNAI ;reguler;6;IDR;1080000;;51;Transaksi normal
+TRX-10223;2026-06-11;Andi P.;;53;elektronik;TRANSFER;SILVER;1;JUTA IDR;0.495;19.4;36.3;Transaksi normal
+TRX-10240;2026-05-14;Rudi H.;;52;KESEHATAN;transfer;gold;1;JUTA IDR;3.045;28.8;78.5;-
+TRX-10257;2026-01-21;Budi S.;;29;elektronik;  tunai ;silver;8;IDR;4005000;30.9;47;Pembelian grosir
+TRX-10274;2026-01-23;Budi S.;;25;FASHION;e-Wallet;Reguler;9;JUTA IDR;3.26;20.5;;Pembelian grosir
+TRX-10291;2026-05-25;Siti A.;;20;Kebutuhan Rumah;e-Wallet;PLATINUM;6;JUTA IDR;0.12;;80.8;Transaksi normal
+TRX-10308;2026-01-03;Dewi L.;;24;elektronik;KREDIT;Gold;8;JUTA IDR;0.515;4.5;89.3;Pelanggan lama
+TRX-10325;2026-03-15;Budi S.;;43;FASHION;e-wallet;Platinum;1;USD;237.81;25.4;36.5;Diskon voucher
+TRX-10342;2026-04-17;Budi S.;;46;Elektronik;kredit;silver;10;JUTA IDR;0.41;11;52.3;Promo akhir pekan
+TRX-10359;2026-06-03;Andi P.;;44;elektronik;Kredit;silver;6;IDR;1680000;19.9;;Diskon voucher
+TRX-10376;2026-10-02;Andi P.;;42;kesehatan;E-Wallet;PLATINUM;2;IDR;4230000;;32.6;Promo akhir pekan
+TRX-10393;2026-08-09;Siti A.;;21;Fashion;  tunai ;REGULER;4;JUTA IDR;4.135;20.1;69.4;Pembelian grosir
+TRX-10410;2026-10-16;Andi P.;;50;Elektronik;TUNAI ;SILVER;2;JUTA IDR;3.225;12.1;85.6;Transaksi normal
